@@ -13,7 +13,7 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-07](UXF-07-handling-date-shows-today.md) | Data do manejo exibe hoje | bug | média | corrigido |
 | [UXF-08](UXF-08-data-quality-warnings-on-fresh-farm.md) | Avisos de qualidade em fazenda nova | ux | baixa | corrigido |
 | [UXF-09](UXF-09-dg-and-cl-unexplained.md) | DG e CL sem explicação | ux | baixa | corrigido |
-| [UXF-10](UXF-10-birth-date-off-by-one-and-wrong-locale.md) | Data de nascimento um dia antes e em formato americano | bug | alta | aberto |
+| [UXF-10](UXF-10-birth-date-off-by-one-and-wrong-locale.md) | Data de nascimento um dia antes e em formato americano | bug | alta | corrigido |
 | [UXF-11](UXF-11-dg-page-blank-for-diagnosed-protocol.md) | DG já lançado aparece como pendente | bug | média | aberto |
 | [UXF-12](UXF-12-dg-milestone-not-marked-done.md) | Marco do DG sem marca de feito | ux | baixa | aberto |
 
