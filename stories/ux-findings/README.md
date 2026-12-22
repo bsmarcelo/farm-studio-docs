@@ -35,7 +35,7 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-29](UXF-29-edit-changes-girolando-badge.md) | Editar um animal muda o selo Girolando e a origem da composição | bug | crítica | corrigido |
 | [UXF-30](UXF-30-birth-from-pregnancy-panel-does-not-save.md) | Registrar parto a partir da gestação não faz nada | bug | crítica | corrigido |
 | [UXF-31](UXF-31-genealogy-tree-bilateral.md) | Redesenhar a árvore genealógica no modelo bilateral | ux | alta | aberto |
-| [UXF-32](UXF-32-embryo-transfer-calf-uses-recipient-as-dam.md) | Bezerro de transferência de embrião fica como filho genético da receptora | bug | crítica | aberto |
+| [UXF-32](UXF-32-embryo-transfer-calf-uses-recipient-as-dam.md) | Bezerro de transferência de embrião fica como filho genético da receptora | bug | crítica | corrigido |
 | [UXF-33](UXF-33-allow-editing-breed.md) | Permitir a edição da raça do animal | ux | média | aberto |
 
 Regra de correção: nunca simplificar a ponto de perder valor técnico; corrigir em camadas (ver a skill).
