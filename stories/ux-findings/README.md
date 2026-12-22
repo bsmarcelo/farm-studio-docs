@@ -16,6 +16,27 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-10](UXF-10-birth-date-off-by-one-and-wrong-locale.md) | Data de nascimento um dia antes e em formato americano | bug | alta | corrigido |
 | [UXF-11](UXF-11-dg-page-blank-for-diagnosed-protocol.md) | DG já lançado aparece como pendente | bug | média | corrigido |
 | [UXF-12](UXF-12-dg-milestone-not-marked-done.md) | Marco do DG sem marca de feito | ux | baixa | corrigido |
+| [UXF-13](UXF-13-seeded-farm-animals-without-entry-date.md) | Fazenda semeada sem data de entrada; informar a data derruba a TP21 | bug | média | aberto |
+| [UXF-14](UXF-14-newborn-profile-crashes.md) | Perfil de bezerro sem pai cadastrado derruba a tela | bug | crítica | corrigido |
+| [UXF-15](UXF-15-birth-discards-vitality-weight.md) | Registro de parto descarta vitalidade, peso e tipo de parto | bug | crítica | corrigido |
+| [UXF-16](UXF-16-semen-sire-lost-on-birth.md) | Pai por sêmen não é gravado no bezerro e a raça é sempre Girolando | bug | crítica | corrigido |
+| [UXF-17](UXF-17-zero-holstein-treated-as-unknown.md) | Pai ou mãe 0% Holandês deixa o bezerro sem composição de sangue | bug | crítica | corrigido |
+| [UXF-18](UXF-18-impossible-data-accepted.md) | API aceita datas, genealogia e sangue impossíveis | bug | crítica | corrigido |
+| [UXF-19](UXF-19-grandparents-not-derived-and-erased.md) | Avós não vêm dos pais cadastrados e a edição apaga os gravados | bug | crítica | corrigido |
+| [UXF-20](UXF-20-dashboard-fabricated-data.md) | Painel mostra dados inventados e conta touros como vacas em lactação | bug | crítica | corrigido |
+| [UXF-21](UXF-21-settings-profile-fake-data.md) | Configurações e Perfil mostram usuários, integrações e sessões fictícios | bug | alta | corrigido |
+| [UXF-22](UXF-22-mobile-layouts-broken.md) | Telas quebradas no celular (390 px) | ux | alta | corrigido |
+| [UXF-23](UXF-23-agenda-hides-overdue.md) | Agenda não sinaliza tarefa atrasada | ux | alta | aberto |
+| [UXF-24](UXF-24-raw-keys-dev-text-and-layout.md) | Chave crua, texto de desenvolvedor e defeitos visuais | bug | média | aberto |
+| [UXF-25](UXF-25-controls-without-name-and-small-targets.md) | Campos sem nome acessível e alvos de toque pequenos | ux | média | aberto |
+| [UXF-26](UXF-26-protocol-status-counts.md) | Contadores de protocolos não somam e o aviso de sexagem conta vacas vazias | bug | alta | aberto |
+| [UXF-27](UXF-27-sexing-result-zero-pregnant.md) | Resultado da sexagem mostra 0 gestantes | bug | crítica | corrigido |
+| [UXF-28](UXF-28-protocol-detail-without-next-action.md) | Detalhe do protocolo sem ação para DG ou sexagem | bug | alta | aberto |
+| [UXF-29](UXF-29-edit-changes-girolando-badge.md) | Editar um animal muda o selo Girolando e a origem da composição | bug | crítica | corrigido |
+| [UXF-30](UXF-30-birth-from-pregnancy-panel-does-not-save.md) | Registrar parto a partir da gestação não faz nada | bug | crítica | corrigido |
+| [UXF-31](UXF-31-genealogy-tree-bilateral.md) | Redesenhar a árvore genealógica no modelo bilateral | ux | alta | aberto |
+| [UXF-32](UXF-32-embryo-transfer-calf-uses-recipient-as-dam.md) | Bezerro de transferência de embrião fica como filho genético da receptora | bug | crítica | corrigido |
+| [UXF-33](UXF-33-allow-editing-breed.md) | Permitir a edição da raça do animal | ux | média | aberto |
 
 Regra de correção: nunca simplificar a ponto de perder valor técnico; corrigir em camadas (ver a skill).
 
