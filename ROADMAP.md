@@ -157,3 +157,16 @@ Keep one story at a time for waves 1 and 2 and the first story of wave 3.
 After that, if the second AI is catching real problems, let Claude and Codex
 take separate stories in separate git worktrees and review each other. Pair a
 backend story with a frontend one, and never run two migrations at once.
+
+## Follow-ups from UXF-18: stories still to write
+
+Found on `bugfix/UXF-18-impossible-data` on 21 December 2026.
+
+| Item | Problem today | What it needs |
+|---|---|---|
+| Edit an animal's breed (UXF-33) | The edit screen and `UpdateAnimal` cannot change the breed. Since UXF-18, genealogy or blood that contradicts the stored breed is refused, so a wrong breed cannot be corrected. | Breed in the edit screen and `UpdateAnimal`, revalidated with the UXF-18 rules; decide which changes are allowed (backend and frontend). |
+| Retire with a date before a recorded service | Retiring an animal on a date earlier than a service already recorded is accepted. | Refuse it, like the birth-date check (backend). |
+| Calving record needs more than 24 months, genealogy about 20.5 | The calving record and the calf registration disagree on the dam's minimum age. | Decide one rule (backend). |
+| Orphan external parents | The add-animal screen creates external parents before the calf. A refused calf leaves them behind, more likely since UXF-18. | Create parents and calf in one request (backend and frontend). |
+| Checks not covered | Grandparent ages, OPU donor age and date, a dam that left the herd before the calf was born, and protocols created with an underage animal (refused only at the service step). | One story per rule, after confirming each with the specialist. |
+| Records saved before the rules | Old impossible records stay editable and nothing was cleaned. | A report of the records that break the new rules, then a decision on each (backend). |
