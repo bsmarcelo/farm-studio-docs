@@ -3,7 +3,7 @@ id: UXF-22
 title: Telas quebradas no celular (390 px)
 type: ux
 severity: alta
-status: aberto
+status: corrigido
 ---
 
 # Telas quebradas no celular (390 px)
@@ -33,3 +33,26 @@ Uma coluna, sem rolagem lateral nem ação fora da tela.
 ![protocol](images/UXF-22-protocol.png)
 
 ![tank](images/UXF-22-tank.png)
+
+## Correção
+
+- Margem das páginas de 16 px no celular (32 px a partir de `sm`).
+- Painéis laterais (resumo do cadastro de animal, genealogia, perfil, eventos, detalhe de protocolo e de rebanho) só ficam ao lado em tela larga; no celular, uma coluna.
+- Painel: métricas, "Hoje na Fazenda" e o mapa empilham.
+- Perfil do animal, agenda, cabeçalho do protocolo e do touro: botões, abas e linhas quebram de linha, então nada fica fora da tela nem cobre o nome.
+- Assistentes (fazenda, animal, parto, protocolo): no celular só o rótulo do passo ativo aparece.
+- Protocolo: seletor de touro e cria esperada ficam abaixo do nome da vaca.
+- Botijão, sêmen, rebanhos e perfil do usuário: cartões em 1 ou 2 colunas.
+- Nomes e brincos longos quebram de linha em vez de serem cortados.
+
+## Testes
+
+- e2e: `e2e/mobile-layout.spec.ts` (8 telas, 390 px, dados simulados); cadastro de fazenda, perfil do animal e parto falham no código antigo e passam no novo.
+- e2e ao vivo: `explore.spec.ts` falha se alguma tela `*-mobile` tiver rolagem lateral, texto fora da tela ou texto cortado.
+- Front (Vitest): não se aplica, o DOM falso não avalia media query.
+
+## Pendências
+
+- Tabelas do Painel e do cadastro ainda rolam para o lado dentro do cartão.
+- A árvore genealógica rola dentro do cartão (largura mínima 620 px); o redesenho é do UXF-31.
+- "Retirar do protocolo" ainda espreme o nome da vaca na lista de participantes.
