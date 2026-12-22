@@ -37,6 +37,12 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-31](UXF-31-genealogy-tree-bilateral.md) | Redesenhar a árvore genealógica no modelo bilateral | ux | alta | aberto |
 | [UXF-32](UXF-32-embryo-transfer-calf-uses-recipient-as-dam.md) | Bezerro de transferência de embrião fica como filho genético da receptora | bug | crítica | corrigido |
 | [UXF-33](UXF-33-allow-editing-breed.md) | Permitir a edição da raça do animal | ux | média | aberto |
+| [UXF-34](UXF-34-birth-records-not-editable.md) | Registros de parto não podem ser corrigidos | bug | alta | aberto |
+| [UXF-35](UXF-35-settings-actions-without-effect.md) | Notificações e ações de conta sem efeito | bug | média | aberto |
+| [UXF-36](UXF-36-mobile-remaining-sideways-scroll.md) | Telas que ainda rolam de lado no celular | ux | média | aberto |
+| [UXF-37](UXF-37-overdue-uses-server-utc-date.md) | "Hoje" do atraso é a data UTC do servidor | bug | média | aberto |
+| [UXF-38](UXF-38-web-test-coverage-gaps.md) | Telas do front sem teste unitário e cobertura abaixo de 80% | ux | baixa | aberto |
+| [UXF-39](UXF-39-confirm-mestizo-breed-rule.md) | Confirmar a regra da raça Mestiço | ux | média | aberto |
 
 Regra de correção: nunca simplificar a ponto de perder valor técnico; corrigir em camadas (ver a skill).
 
