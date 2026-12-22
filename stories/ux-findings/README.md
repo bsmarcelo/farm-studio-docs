@@ -28,7 +28,7 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-22](UXF-22-mobile-layouts-broken.md) | Telas quebradas no celular (390 px) | ux | alta | corrigido |
 | [UXF-23](UXF-23-agenda-hides-overdue.md) | Agenda não sinaliza tarefa atrasada | ux | alta | corrigido |
 | [UXF-24](UXF-24-raw-keys-dev-text-and-layout.md) | Chave crua, texto de desenvolvedor e defeitos visuais | bug | média | corrigido |
-| [UXF-25](UXF-25-controls-without-name-and-small-targets.md) | Campos sem nome acessível e alvos de toque pequenos | ux | média | aberto |
+| [UXF-25](UXF-25-controls-without-name-and-small-targets.md) | Campos sem nome acessível e alvos de toque pequenos | ux | média | corrigido |
 | [UXF-26](UXF-26-protocol-status-counts.md) | Contadores de protocolos não somam e o aviso de sexagem conta vacas vazias | bug | alta | aberto |
 | [UXF-27](UXF-27-sexing-result-zero-pregnant.md) | Resultado da sexagem mostra 0 gestantes | bug | crítica | corrigido |
 | [UXF-28](UXF-28-protocol-detail-without-next-action.md) | Detalhe do protocolo sem ação para DG ou sexagem | bug | alta | aberto |
