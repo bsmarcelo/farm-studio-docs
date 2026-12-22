@@ -26,7 +26,7 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-20](UXF-20-dashboard-fabricated-data.md) | Painel mostra dados inventados e conta touros como vacas em lactação | bug | crítica | corrigido |
 | [UXF-21](UXF-21-settings-profile-fake-data.md) | Configurações e Perfil mostram usuários, integrações e sessões fictícios | bug | alta | corrigido |
 | [UXF-22](UXF-22-mobile-layouts-broken.md) | Telas quebradas no celular (390 px) | ux | alta | corrigido |
-| [UXF-23](UXF-23-agenda-hides-overdue.md) | Agenda não sinaliza tarefa atrasada | ux | alta | aberto |
+| [UXF-23](UXF-23-agenda-hides-overdue.md) | Agenda não sinaliza tarefa atrasada | ux | alta | corrigido |
 | [UXF-24](UXF-24-raw-keys-dev-text-and-layout.md) | Chave crua, texto de desenvolvedor e defeitos visuais | bug | média | aberto |
 | [UXF-25](UXF-25-controls-without-name-and-small-targets.md) | Campos sem nome acessível e alvos de toque pequenos | ux | média | aberto |
 | [UXF-26](UXF-26-protocol-status-counts.md) | Contadores de protocolos não somam e o aviso de sexagem conta vacas vazias | bug | alta | aberto |
