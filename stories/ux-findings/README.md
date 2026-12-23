@@ -38,7 +38,7 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-32](UXF-32-embryo-transfer-calf-uses-recipient-as-dam.md) | Bezerro de transferência de embrião fica como filho genético da receptora | bug | crítica | corrigido |
 | [UXF-33](UXF-33-allow-editing-breed.md) | Permitir a edição da raça do animal | ux | média | corrigido |
 | [UXF-34](UXF-34-birth-records-not-editable.md) | Registros de parto não podem ser corrigidos | bug | alta | corrigido |
-| [UXF-35](UXF-35-settings-actions-without-effect.md) | Notificações e ações de conta sem efeito | bug | média | aberto |
+| [UXF-35](UXF-35-settings-actions-without-effect.md) | Notificações e ações de conta sem efeito | bug | média | corrigido |
 | [UXF-36](UXF-36-mobile-remaining-sideways-scroll.md) | Telas que ainda rolam de lado no celular | ux | média | aberto |
 | [UXF-37](UXF-37-overdue-uses-server-utc-date.md) | "Hoje" do atraso é a data UTC do servidor | bug | média | aberto |
 | [UXF-38](UXF-38-web-test-coverage-gaps.md) | Telas do front sem teste unitário e cobertura abaixo de 80% | ux | baixa | aberto |
@@ -48,6 +48,9 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-42](UXF-42-flaky-indicators-performance-test.md) | Teste de desempenho dos indicadores falha conforme a carga da máquina | bug | baixa | aberto |
 | [UXF-43](UXF-43-breed-sent-as-translated-label.md) | O cadastro envia a raça pelo rótulo do idioma da tela | bug | média | aberto |
 | [UXF-44](UXF-44-edit-shows-girolando-fields-for-pure-breed.md) | A edição de um animal de raça pura mostra a fração e o registro Girolando | ux | baixa | aberto |
+| [UXF-45](UXF-45-notifications-are-never-sent.md) | Nenhuma notificação é enviada: não existe envio de alertas nem de e-mails | bug | média | aberto |
+| [UXF-46](UXF-46-no-ownership-transfer-or-farm-deletion.md) | Não há transferência de propriedade nem exclusão de fazenda | ux | média | aberto |
+| [UXF-47](UXF-47-closing-account-keeps-entra-sign-in.md) | Encerrar a conta não remove o login do Entra External ID | bug | baixa | aberto |
 
 Regra de correção: nunca simplificar a ponto de perder valor técnico; corrigir em camadas (ver a skill).
 
