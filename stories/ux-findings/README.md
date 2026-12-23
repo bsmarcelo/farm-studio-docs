@@ -45,6 +45,7 @@ Achados da jornada Playwright ao vivo (`pnpm test:e2e:live`) e da revisão por p
 | [UXF-39](UXF-39-confirm-mestizo-breed-rule.md) | Confirmar a regra da raça Mestiço | ux | média | aberto |
 | [UXF-40](UXF-40-protocol-list-banner-without-expected-date.md) | Faixa da lista de protocolos sem a data prevista do DG ou da sexagem | ux | baixa | aberto |
 | [UXF-41](UXF-41-birth-record-date-and-live-calf-correction.md) | Corrigir a data do parto e excluir o registro de uma cria viva | bug | média | aberto |
+| [UXF-42](UXF-42-flaky-indicators-performance-test.md) | Teste de desempenho dos indicadores falha conforme a carga da máquina | bug | baixa | aberto |
 
 Regra de correção: nunca simplificar a ponto de perder valor técnico; corrigir em camadas (ver a skill).
 

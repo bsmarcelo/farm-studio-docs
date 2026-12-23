@@ -55,4 +55,6 @@ O que mudou:
 - Corrigir a data do parto ou vivo/natimorto sem excluir e registrar de novo (UXF-41).
 - Excluir o registro de uma cria viva (exige decidir o que acontece com o animal) (UXF-41).
 - Se um natimorto é excluído e resta um gêmeo vivo, a gestação continua "natimorto" (UXF-41).
-- Os natimortos antigos gravados como animais ativos seguem no rebanho até a baixa manual.
+- Os natimortos antigos gravados como animais ativos seguem no rebanho até a baixa manual. Sem migração: não há como identificá-los com segurança em massa. O especialista pode definir um critério (por exemplo, nome "Natimorto" criado no dia do parto) para uma rotina de correção.
+- A suíte de integração tem um teste de desempenho sensível à carga da máquina, `ReproductiveIndicatorsPerformanceTests.Handle_LargeFarm_RespondsUnderOneSecond` (p95 de 1357 ms contra o limite de 1 s numa execução; passou em outras). Não tem relação com partos; foi registrado para acompanhamento (UXF-42).
+- O Sonar reprovou a primeira análise por cobertura do código novo (28% no back e 33% no front, mínimo 80%), sem issues. Foi corrigido com testes de integração das rotas e testes do front dos novos componentes e hooks.
